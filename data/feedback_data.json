@@ -1,0 +1,170 @@
+[
+  {
+    "timestamp": "2026-01-06T14:23:58.954330",
+    "session_id": "f03b8369-4330-4ff2-bc76-b1593a6015f7",
+    "rating": 4,
+    "comment": "none",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-06T14:28:54.946180",
+    "session_id": "f03b8369-4330-4ff2-bc76-b1593a6015f7",
+    "rating": 3,
+    "comment": "it was oka",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-06T14:54:10.407300",
+    "session_id": "f03b8369-4330-4ff2-bc76-b1593a6015f7",
+    "rating": 5,
+    "comment": "excellent response",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-07T06:50:45.878273",
+    "session_id": "f03b8369-4330-4ff2-bc76-b1593a6015f7",
+    "rating": 4,
+    "comment": "Good response, clear instructions",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-07T07:35:56.041827",
+    "session_id": "f03b8369-4330-4ff2-bc76-b1593a6015f7",
+    "rating": 4,
+    "comment": "great follow up",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-07T07:43:39.657003",
+    "session_id": "f03b8369-4330-4ff2-bc76-b1593a6015f7",
+    "rating": 3,
+    "comment": "repeatative",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-07T08:00:14.399443",
+    "session_id": "47093c6f-5395-44bf-be49-32e349629d6e",
+    "rating": 5,
+    "comment": "it escalate immediately",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-07T08:03:32.503187",
+    "session_id": "e5b1b94d-f5df-4c96-9c07-f84360d123af",
+    "rating": 4,
+    "comment": "",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-07T08:18:35.093648",
+    "session_id": "ba87c936-8c88-40d5-8f0a-0872de1be955",
+    "rating": 5,
+    "comment": "",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-07T08:30:29.268493",
+    "session_id": "ba87c936-8c88-40d5-8f0a-0872de1be955",
+    "rating": 4,
+    "comment": "",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-07T08:39:25.603700",
+    "session_id": "fb5974ed-3dfa-4739-af7e-d1d64efdef63",
+    "rating": 5,
+    "comment": "",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-07T08:40:28.419555",
+    "session_id": "fb5974ed-3dfa-4739-af7e-d1d64efdef63",
+    "rating": 4,
+    "comment": "",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-07T08:44:20.564968",
+    "session_id": "08779ec0-ef83-4566-a84e-893a42fc085e",
+    "rating": 5,
+    "comment": "",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-07T09:49:31.073341",
+    "session_id": "0be18f40-f34c-45f4-8db8-4907b9994203",
+    "rating": 3,
+    "comment": "It was very good natural language, and automation for customer support. The wait time is a bit long and the first reply could wait to hear my issue before assuming.",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-07T12:35:14.918824",
+    "session_id": "3324de61-2672-4ace-a6a9-d11273d456dc",
+    "rating": 5,
+    "comment": "",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-08T07:23:25.525325",
+    "session_id": "d4e4acd3-97e0-4ae9-a15f-fbbaf93cbff9",
+    "rating": 4,
+    "comment": "good response, reduced waiting time and much better latency. the chatbot can fully understand natural language and have better understanding of the situation",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-08T07:25:55.542130",
+    "session_id": "574fb29c-c34e-43fb-a8a8-47d05bfa620d",
+    "rating": 5,
+    "comment": "brilliant, it remembers the last interactions and its fully functional",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-08T07:29:39.582272",
+    "session_id": "810c9924-539a-4b93-8feb-448b8bfe71f4",
+    "rating": 5,
+    "comment": "Great response.",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-08T07:30:46.853294",
+    "session_id": "810c9924-539a-4b93-8feb-448b8bfe71f4",
+    "rating": 5,
+    "comment": "Good results.",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-08T07:39:14.084296",
+    "session_id": "1eb47d86-554d-4372-af98-b59c57792d1d",
+    "rating": 4,
+    "comment": "",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-08T07:44:12.691804",
+    "session_id": "1eb47d86-554d-4372-af98-b59c57792d1d",
+    "rating": 5,
+    "comment": "",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-08T08:32:34.377531",
+    "session_id": "f7807431-2e1b-4f94-97d1-96cbab22bea8",
+    "rating": 5,
+    "comment": "amazing response",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-08T08:40:20.129550",
+    "session_id": "f7807431-2e1b-4f94-97d1-96cbab22bea8",
+    "rating": 5,
+    "comment": "",
+    "intent": ""
+  },
+  {
+    "timestamp": "2026-01-08T10:17:07.666938",
+    "session_id": "f1bd047a-7ba1-40c4-ad6a-bcedb77dd2a3",
+    "rating": 5,
+    "comment": "It was improved a lot, the waiting time is good and the answers are natural. i like it a lot.",
+    "intent": ""
+  }
+]
